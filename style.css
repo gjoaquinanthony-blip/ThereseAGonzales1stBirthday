@@ -1,0 +1,54 @@
+"/* Pink balloon theme for Therese's 1st Birthday */
+:root{
+  --bg:#fff0f6;
+  --card:#fff;
+  --accent:#ff5fa2;
+  --muted:#9b6b82;
+  --danger:#d9534f;
+  --shadow: 0 8px 24px rgba(149, 56, 99, 0.12);
+  --radius:16px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#fff5f9,var(--bg));color:#4a1630}
+.container{max-width:920px;margin:28px auto;padding:20px}
+
+.hero{background:linear-gradient(90deg, rgba(255,255,255,0.9), rgba(255,255,255,0.8));padding:26px;border-radius:22px;box-shadow:var(--shadow);text-align:center;margin-bottom:18px}
+.hero h1{margin:0;font-size:1.9rem;color:#6b0b40;letter-spacing:0.3px}
+.subtitle{margin:6px 0 0;font-weight:600;color:var(--accent)}
+.venue{margin:8px 0 0;color:var(--muted);font-size:0.95rem}
+
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:var(--shadow);margin-bottom:16px}
+.form-card h2,.tracker-card h2{margin-top:0}
+.row{display:flex;flex-direction:column;margin-bottom:10px}
+.row label{font-size:0.9rem;margin-bottom:6px;color:#6b0b40}
+.row input{padding:10px 12px;border-radius:10px;border:1px solid #f0cfe0;background:transparent;outline:none;font-size:1rem}
+
+.actions{display:flex;gap:8px;align-items:center}
+.btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+.btn.primary{background:var(--accent);color:white}
+.btn.ghost{background:transparent;border:1px solid #ffd3e7;color:var(--accent)}
+.btn.accent{background:#f6a6cd;color:white}
+.btn.danger{background:var(--danger);color:white}
+
+.note{font-size:0.85rem;color:var(--muted);margin-top:8px}
+.download-row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+
+.attendance-list{list-style:none;padding:0;margin:0;max-height:380px;overflow:auto}
+.attendance-list li{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:10px;margin-bottom:8px;background:linear-gradient(90deg,#fff,#fff6fb);border:1px solid #ffeef6}
+.attendance-left{display:flex;gap:12px;align-items:center}
+.avatar{width:44px;height:44px;border-radius:50%;display:inline-grid;place-items:center;background:linear-gradient(135deg,#ffd4ed,#ffb7d9);font-weight:700;color:#6b0b40}
+.meta{display:flex;flex-direction:column}
+.meta .name{font-weight:700}
+.meta .sub{font-size:0.85rem;color:var(--muted)}
+
+.small{font-size:0.9rem;color:var(--muted)}
+
+.footer{text-align:center;color:var(--muted);font-size:0.9rem;margin-top:6px}
+
+/* Responsive */
+@media (max-width:640px){
+  .container{padding:12px}
+  .hero h1{font-size:1.4rem}
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Therese's 1st Birthday — Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Therese Clementine A. Gonzales</h1>
+      <p class="subtitle">1st Birthday — November 8, 2025 | 1:00–3:00 PM</p>
+      <p class="venue">M. Concepcion Ave, corner R. Jabson St, Pasig</p>
+    </header>
+
+    <section class="card form-card">
+      <h2>RSVP / Check‑in</h2>
+      <form id="rsvpForm" autocomplete="off">
+        <div class="row">
+          <label for="name">Full name</label>
+          <input id="name" name="name" required placeholder="e.g. Juan dela Cruz" />
+        </div>
+        <div class="row">
+          <label for="guests">Number of guests (including the person)</label>
+          <input id="guests" name="guests" type="number" min="1" value="1" required />
+        </div>
+        <div class="row">
+          <label for="message">Message (optional)</label>
+          <input id="message" name="message" placeholder="Short message for Therese" />
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn primary">Submit RSVP</button>
+          <button type="button" id="clearForm" class="btn ghost">Clear</button>
+        </div>
+      </form>
+      <p class="note">Entries are saved locally on this device. You can export the full list as CSV.</p>
+      <div class="download-row">
+        <button id="downloadCsv" class="btn accent">Download Attendance (CSV)</button>
+        <button id="clearAll" class="btn danger">Clear All (local only)</button>
+      </div>
+    </section>
+
+    <section class="card tracker-card">
+      <h2>Realtime Attendance Tracker</h2>
+      <p class="small">Who has checked in — newest at top. Everyone can see who entered.</p>
+      <ul id="attendanceList" class="attendance-list" aria-live="polite"></ul>
+    </section>
+
+    <footer class="footer">
+      <p>Made for Therese's 1st Birthday 🎈 — Pink & balloons theme</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
